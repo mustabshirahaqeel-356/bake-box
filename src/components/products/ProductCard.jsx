@@ -1,11 +1,7 @@
-import Badge from './Badge.jsx'
-
-function ProductCard({ name, price, description, badge }) {
+function ProductCard({ name, price }) {
   return (
     <article className="card">
-      <Badge text={badge} />
       <h3>{name}</h3>
-      <p className="card-desc">{description}</p>
       <p className="price">Rs {price}</p>
     </article>
   )
