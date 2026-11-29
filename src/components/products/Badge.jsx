@@ -1,9 +1,9 @@
 function Badge({ text }) {
-  return (
-    <span className={text === 'New' ? 'badge badge-new' : 'badge'}>
-      {text}
-    </span>
-  )
+  let className = 'badge'
+  if (text === 'New') className = 'badge badge-new'
+  if (text === 'Sold out') className = 'badge badge-soldout'
+
+  return <span className={className}>{text}</span>
 }
 
 export default Badge
