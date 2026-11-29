@@ -369,3 +369,21 @@ body {
   color: #9aa1ab;
   cursor: not-allowed;
 }
+
+/* ---------- Lab 09: reviews ---------- */
+.average {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #7b1e22;
+}
+
+.empty-msg {
+  background: #fff;
+  border: 2px dashed #efe0d6;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 0;
+  color: #6b5b5e;
+  font-size: 1.1rem;
+}
