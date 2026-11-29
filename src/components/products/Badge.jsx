@@ -1,5 +1,9 @@
-function Badge() {
-  return <span className="badge">Bestseller</span>
+function Badge({ text }) {
+  return (
+    <span className={text === 'New' ? 'badge badge-new' : 'badge'}>
+      {text}
+    </span>
+  )
 }
 
 export default Badge
