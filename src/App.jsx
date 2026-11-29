@@ -1,7 +1,7 @@
 import ShopHeader from './components/layout/ShopHeader.jsx'
 import ProductSection from './components/products/ProductSection.jsx'
 import ReviewSection from './components/reviews/ReviewSection.jsx'
-import OrderInfo from './components/order/OrderInfo.jsx'
+import CartSummary from './components/order/CartSummary.jsx'
 import Footer from './components/layout/Footer.jsx'
 
 function App() {
@@ -10,7 +10,7 @@ function App() {
       <ShopHeader />
       <ProductSection />
       <ReviewSection />
-      <OrderInfo />
+      <CartSummary />
       <Footer />
     </div>
   )

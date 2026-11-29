@@ -387,3 +387,20 @@ body {
   color: #6b5b5e;
   font-size: 1.1rem;
 }
+
+/* ---------- Lab 09: cart ---------- */
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 2px dashed #efe0d6;
+  font-size: 1.15rem;
+}
+
+.cart-total {
+  border-bottom: none;
+  color: #7b1e22;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
